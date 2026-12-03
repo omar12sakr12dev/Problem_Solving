@@ -35,7 +35,7 @@ My accepted solutions to the Codeforces problem sheets from the MWSD group (Most
 ## How to add a solution
 
 1. Find the sheet folder and create a folder for the problem: `<code>-<problem-title-in-kebab-case>/`.
-2. Copy `TEMPLATE/solution.cpp` into it and write the solution.
+2. Copy `../TEMPLATE/solution.cpp` into it and write the solution.
 3. Add a `README.md` in the problem folder with the problem link, a short approach, and the time and space complexity.
 4. Update the solved count in this README and in the sheet README.
 

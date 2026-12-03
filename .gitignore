@@ -1,0 +1,18 @@
+# C++ build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.a
+*.so
+*.dylib
+a.out
+# Build directories
+build/
+bin/
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
