@@ -6,7 +6,7 @@ My Codeforces problem-solving solutions, organized by sheets group. Each group l
 
 | Group | Folder | Solved | Sheets |
 | ----- | ------ | ------ | ------ |
-| MWSD (Mostafa Saad sheets) | [MWSD](MWSD/) | 88 | 01 Data Types - Conditions, 02 Loops, 03 Arrays, 04 Strings, 05 Functions, 06 Math - Geometry, 08 General - Easy |
+| MWSD (Mostafa Saad sheets) | [Codeforces_MWSD](Codeforces_MWSD/) | 88 | 01 Data Types - Conditions, 02 Loops, 03 Arrays, 04 Strings, 05 Functions, 06 Math - Geometry, 08 General - Easy |
 
 ## Access
 
@@ -16,8 +16,8 @@ My Codeforces problem-solving solutions, organized by sheets group. Each group l
 
 ## Structure
 
-- Each group folder contains one folder per sheet, for example `MWSD/sheet-01-data-types-conditions/`.
-- Each sheet is divided by problem: every problem has its own folder inside its sheet, named after the problem code and title, for example `MWSD/sheet-01-data-types-conditions/A-say-hello-with-c++/`.
+- Each group folder contains one folder per sheet, for example `Codeforces_MWSD/sheet-01-data-types-conditions/`.
+- Each sheet is divided by problem: every problem has its own folder inside its sheet, named after the problem code and title, for example `Codeforces_MWSD/sheet-01-data-types-conditions/A-say-hello-with-c++/`.
 - Each problem folder contains:
   - `solution.cpp` — the accepted solution
   - `README.md` — problem summary, approach, and time and space complexity
